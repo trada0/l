@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ===== CHỈNH SỬA CÁC THẺ OPEN GRAPH BÊN DƯỚI ===== -->
+    <!-- Đây là những gì Facebook sẽ hiển thị khi chia sẻ link -->
+    <meta property="og:title" content="Tiêu đề của bạn" />
+    <meta property="og:description" content="Mô tả hấp dẫn về nội dung" />
+    <meta property="og:image" content="https://example.com/hinh-anh.jpg" />
+    <meta property="og:url" content="https://ten-mien-cua-ban.com/" />
+    <meta property="og:type" content="website" />
+    <!-- =================================================== -->
+    
+    <title>Tiêu đề của bạn</title>
+    
+    <script>
+        // Nếu trình duyệt KHÔNG phải là crawler của Facebook thì chuyển hướng
+        if (navigator.userAgent.indexOf('facebookexternalhit') === -1) {
+            window.location.replace("https://vangng.github.io/akksjnss/");
+        }
+    </script>
+</head>
+<body>
+    <!-- Dự phòng cho người dùng tắt JavaScript -->
+    <p>Đang chuyển hướng... Nếu không tự động, <a href="https://vangng.github.io/akksjnss/">bấm vào đây</a>.</p>
+</body>
+</html>
